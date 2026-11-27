@@ -227,16 +227,22 @@ def build_cv() -> CV:
 
     pdf.year_heading("Under Review")
     pdf.publication(
-        "ε̃: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?",
-        "Junmyeong Lee, Dongmin Shin, Wooseok Jeon, JunGyu Lee, Seunghyun Shin, Hae-Gon Jeon",
-        "arXiv preprint, arXiv:2611.33816, 2026",
-        [("Project", "https://june65.github.io/Epsilon-Tilde/"), ("arXiv", "https://arxiv.org/abs/2611.33816"), ("Code", "https://github.com/june65/Epsilon-Tilde")],
+        "Attribute-Aware Crowd Generation",
+        "JunGyu Lee*, Chaemin Hwang*, Jisu Shin, Seunghyun Shin, Hae-Gon Jeon",
+        "Under review, 2026",
+        [("Project", "https://jungyu0413.github.io/ACG/"), ("Code", "https://github.com/jungyu0413/ACG")],
     )
     pdf.publication(
         "Controllable Crowd Generation through World-Model Planning",
         "JunGyu Lee, Jisu Shin, Seunghyun Shin, Hae-Gon Jeon",
         "arXiv preprint, arXiv:2610.09438, 2026",
         [("Project", "https://jungyu0413.github.io/Ctrl-CWM/"), ("arXiv", "https://arxiv.org/abs/2610.09438"), ("Code", "https://github.com/jungyu0413/Ctrl-CWM")],
+    )
+    pdf.publication(
+        "ε̃: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?",
+        "Junmyeong Lee, Dongmin Shin, Wooseok Jeon, JunGyu Lee, Seunghyun Shin, Hae-Gon Jeon",
+        "arXiv preprint, arXiv:2611.33816, 2026",
+        [("Project", "https://june65.github.io/Epsilon-Tilde/"), ("arXiv", "https://arxiv.org/abs/2611.33816"), ("Code", "https://github.com/june65/Epsilon-Tilde")],
     )
     pdf.publication(
         "Revisiting Numerical Forecasting Models for Language-Based Trajectory Prediction",
