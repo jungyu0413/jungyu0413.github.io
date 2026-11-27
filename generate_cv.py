@@ -19,8 +19,8 @@ class CV(FPDF):
         self.left = 18
         self.right = 192
         self.content_w = self.right - self.left
-        self.set_margins(self.left, 14, 210 - self.right)
-        self.set_auto_page_break(auto=True, margin=13)
+        self.set_margins(self.left, 12, 210 - self.right)
+        self.set_auto_page_break(auto=True, margin=11)
         self.add_font("cv", "", FONT_DIR / "Arial.ttf")
         self.add_font("cv", "B", FONT_DIR / "Arial Bold.ttf")
         self.add_font("cv", "I", FONT_DIR / "Arial Italic.ttf")
@@ -100,7 +100,7 @@ class CV(FPDF):
         self.cell(0, 5, label, new_x="LMARGIN", new_y="NEXT")
         self.ln(1)
 
-    def authors_line(self, authors: str, size=9.5, h=4.3):
+    def authors_line(self, authors: str, size=9.5, h=4.2):
         for i, part in enumerate(authors.split(ME)):
             if i:
                 self.set_bold(size)
@@ -112,14 +112,14 @@ class CV(FPDF):
     def publication(self, authors: str, title: str, venue: str, links=()):
         self.authors_line(authors)
         self.set_bold(10)
-        self.line_text(self.content_w, 4.6, title)
+        self.line_text(self.content_w, 4.4, title)
         self.set_body(9.5)
         self.set_text_color(90, 93, 105)
-        self.line_text(self.content_w, 4.3, venue)
+        self.line_text(self.content_w, 4.2, venue)
         self.set_text_color(0, 0, 0)
         if links:
             self.link_row(links)
-        self.ln(0.8)
+        self.ln(0.4)
 
 
 def build_cv() -> CV:
@@ -193,6 +193,12 @@ def build_cv() -> CV:
     pdf.ln(1)
 
     pdf.year_heading("Under Review")
+    pdf.publication(
+        "Junmyeong Lee, Dongmin Shin, Wooseok Jeon, JunGyu Lee, Seunghyun Shin, Hae-Gon Jeon",
+        "ε̃: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?",
+        "arXiv preprint arXiv:2611.33816, 2026 (Under review)",
+        [("Project", "https://june65.github.io/Epsilon-Tilde/"), ("arXiv", "https://arxiv.org/abs/2611.33816"), ("Code", "https://github.com/june65/Epsilon-Tilde")],
+    )
     pdf.publication(
         "JunGyu Lee, Jisu Shin, Seunghyun Shin, Hae-Gon Jeon",
         "Controllable Crowd Generation through World-Model Planning",
