@@ -229,8 +229,8 @@ def build_cv() -> CV:
     pdf.publication(
         "Attribute-Aware Crowd Generation",
         "JunGyu Lee*, Chaemin Hwang*, Jisu Shin, Seunghyun Shin, Hae-Gon Jeon",
-        "Under review, 2026",
-        [("Project", "https://jungyu0413.github.io/ACG/"), ("Code", "https://github.com/jungyu0413/ACG")],
+        "arXiv preprint, arXiv:2611.37014, 2026",
+        [("Project", "https://jungyu0413.github.io/ACG/"), ("arXiv", "https://arxiv.org/abs/2611.37014"), ("Code", "https://github.com/jungyu0413/ACG")],
     )
     pdf.publication(
         "Controllable Crowd Generation through World-Model Planning",
