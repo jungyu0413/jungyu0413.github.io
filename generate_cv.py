@@ -173,7 +173,7 @@ class CV(FPDF):
             if links:
                 self.link_row(links, 9, 4.4)
         self.set_text_color(*INK)
-        self.ln(2.8)
+        self.ln(2.4)
 
 
 def build_cv() -> CV:
@@ -256,10 +256,12 @@ def build_cv() -> CV:
         "arXiv preprint, arXiv:2610.30969, 2026",
         [("Project", "https://sanghunhan92.github.io/conference/IORA/"), ("arXiv", "https://arxiv.org/abs/2610.30969")],
     )
+
+    pdf.year_heading("2027")
     pdf.publication(
         "Skeleton-Guided Progressive Test-Time Adaptation for Thin Curvilinear Structures",
         "Boa Jang*, JunGyu Lee*, Gwanho Lee, Jinwook Choi, Young-Gon Kim",
-        "arXiv preprint, arXiv:2610.11104, 2026",
+        "AAAI Conference on Artificial Intelligence (AAAI), 2027",
         [("Project", "https://boa-jang.github.io/SGP-TTA/"), ("arXiv", "https://arxiv.org/abs/2610.11104"), ("Code", "https://github.com/Boa-Jang/SGPTTA")],
     )
 
