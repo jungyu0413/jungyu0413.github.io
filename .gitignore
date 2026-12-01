@@ -1,3 +1,12 @@
 .DS_Store
 **/.DS_Store
 .cv-venv/
+__pycache__/
+
+# Paper materials kept on this computer only: review copies, slides, source mirrors, superseded demos
+papers/*/paper.pdf
+papers/*/appendix.pdf
+papers/*/slides.pptx
+papers/*/slides_media/
+papers/*/code/
+papers/*/media/demo_previous.mp4
