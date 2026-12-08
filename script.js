@@ -1,5 +1,5 @@
-// Play publication videos only while they are on screen
-const videos = document.querySelectorAll('.pub-thumb video');
+// Play publication and research-interest videos only while they are on screen
+const videos = document.querySelectorAll('.pub-thumb video, .interest-media video');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 if (!reduceMotion) {
