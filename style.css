@@ -122,8 +122,8 @@ h2 {
 .interests {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
 }
 
 .interest-media {
@@ -143,7 +143,7 @@ h2 {
 }
 
 .interest h3 {
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 700;
   color: var(--heading);
   line-height: 1.35;
@@ -151,7 +151,7 @@ h2 {
 }
 
 .interest p {
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   line-height: 1.45;
   color: var(--muted);
 }
@@ -281,12 +281,8 @@ footer {
   }
 
   .interests {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
-  }
-
-  .interest-media {
-    max-width: 420px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 14px;
   }
 
   .two-col {
