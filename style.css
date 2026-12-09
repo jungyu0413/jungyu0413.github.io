@@ -118,6 +118,27 @@ h2 {
   font-variant-numeric: tabular-nums;
 }
 
+.dated-list li[hidden] {
+  display: none;
+}
+
+.list-toggle {
+  display: block;
+  margin: 4px 0 0 104px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font: inherit;
+  cursor: pointer;
+}
+
+.list-toggle:hover,
+.list-toggle:focus-visible {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
 /* ===== Research interests ===== */
 .interests {
   list-style: none;
@@ -292,5 +313,9 @@ footer {
 
   .dated-list li {
     grid-template-columns: 80px 1fr;
+  }
+
+  .list-toggle {
+    margin-left: 92px;
   }
 }
