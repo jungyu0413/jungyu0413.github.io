@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=19">
+  <link rel="stylesheet" href="style.css?v=20">
 </head>
 <body>
 
@@ -116,8 +116,13 @@
   <!-- Publications -->
   <section id="publications">
     <h2>Publications</h2>
+    <div class="pub-filters" role="group" aria-label="Filter publications">
+      <button type="button" class="pub-filter is-active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="pub-filter" data-filter="preprint" aria-pressed="false">Under Review</button>
+      <button type="button" class="pub-filter" data-filter="conference" aria-pressed="false">Conference</button>
+    </div>
 
-    <div class="pub">
+    <div class="pub" data-type="preprint">
       <div class="pub-thumb"><video src="thumbs/ACG.mp4" poster="thumbs/ACG.jpg" muted loop playsinline preload="metadata"></video></div>
       <div class="pub-body">
         <a class="pub-title" href="https://jungyu0413.github.io/ACG/" target="_blank" rel="noopener noreferrer">Attribute-Aware Crowd Generation</a>
@@ -131,7 +136,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-type="preprint">
       <div class="pub-thumb"><video src="thumbs/Ctrl-CWM.mp4" poster="thumbs/Ctrl-CWM.jpg" muted loop playsinline preload="metadata"></video></div>
       <div class="pub-body">
         <a class="pub-title" href="https://jungyu0413.github.io/Ctrl-CWM/" target="_blank" rel="noopener noreferrer">Controllable Crowd Generation through World-Model Planning</a>
@@ -145,7 +150,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-type="preprint">
       <div class="pub-thumb"><video src="thumbs/Epsilon-Tilde.mp4" poster="thumbs/Epsilon-Tilde.jpg" muted loop playsinline preload="metadata"></video></div>
       <div class="pub-body">
         <a class="pub-title" href="https://june65.github.io/Epsilon-Tilde/" target="_blank" rel="noopener noreferrer">ε̃: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?</a>
@@ -159,7 +164,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-type="preprint">
       <div class="pub-thumb"><video src="thumbs/MoRE.mp4" poster="thumbs/MoRE.jpg" muted loop playsinline preload="metadata"></video></div>
       <div class="pub-body">
         <a class="pub-title" href="https://jungyu0413.github.io/MoRE/" target="_blank" rel="noopener noreferrer">Revisiting Numerical Forecasting Models for Language-Based Trajectory Prediction</a>
@@ -173,7 +178,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-type="preprint">
       <div class="pub-thumb"><video src="thumbs/IORA.mp4" poster="thumbs/IORA.jpg" muted loop playsinline preload="metadata"></video></div>
       <div class="pub-body">
         <a class="pub-title" href="https://sanghunhan92.github.io/conference/IORA/" target="_blank" rel="noopener noreferrer">IORA: Irregular Object Immobilization under Restricted Actuation</a>
@@ -186,7 +191,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-type="conference">
       <div class="pub-thumb"><video src="thumbs/SGP-TTA.mp4?v=6" poster="thumbs/SGP-TTA.jpg?v=6" muted loop playsinline preload="metadata"></video></div>
       <div class="pub-body">
         <a class="pub-title" href="https://boa-jang.github.io/SGP-TTA/" target="_blank" rel="noopener noreferrer">Skeleton-Guided Progressive Test-Time Adaptation for Thin Curvilinear Structures</a>
@@ -200,7 +205,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-type="conference">
       <div class="pub-thumb"><video src="thumbs/ComPose.mp4" poster="thumbs/ComPose.jpg" muted loop playsinline preload="metadata"></video></div>
       <div class="pub-body">
         <a class="pub-title" href="https://jsshin.com/ComPose/" target="_blank" rel="noopener noreferrer">ComPose: When to Trust Hands for Object Pose Tracking</a>
@@ -213,7 +218,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-type="conference">
       <div class="pub-thumb"><video src="thumbs/DTC-TRUS.mp4?v=4" poster="thumbs/DTC-TRUS.jpg?v=4" muted loop playsinline preload="metadata"></video></div>
       <div class="pub-body">
         <a class="pub-title" href="https://dydevelop.github.io/DTC-TRUS/" target="_blank" rel="noopener noreferrer">Distilling Temporal Coherence into 2D Networks for TRUS Prostate Video Segmentation</a>
@@ -228,7 +233,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-type="conference">
       <div class="pub-thumb"><video src="thumbs/PSCT-Net.mp4?v=2" poster="thumbs/PSCT-Net.jpg?v=2" muted loop playsinline preload="metadata"></video></div>
       <div class="pub-body">
         <a class="pub-title" href="https://dydevelop.github.io/PSCT-Net/" target="_blank" rel="noopener noreferrer">PSCT-Net: Geometry-Aware Pediatric Skull CT Reconstruction via Differentiable Back-Projection and Attention-Guided Refinement</a>
@@ -243,7 +248,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-type="conference">
       <div class="pub-thumb"><video src="thumbs/V-NAW.mp4?v=2" poster="thumbs/V-NAW.jpg?v=2" muted loop playsinline preload="metadata"></video></div>
       <div class="pub-body">
         <a class="pub-title" href="https://jungyu0413.github.io/V-NAW/" target="_blank" rel="noopener noreferrer">V-NAW: Video-based Noise-aware Adaptive Weighting for Facial Expression Recognition</a>
@@ -258,7 +263,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-type="conference">
       <div class="pub-thumb"><video src="thumbs/NLA.mp4?v=2" poster="thumbs/NLA.jpg?v=2" muted loop playsinline preload="metadata"></video></div>
       <div class="pub-body">
         <a class="pub-title" href="https://jungyu0413.github.io/NLA/" target="_blank" rel="noopener noreferrer">Navigating Label Ambiguity for Facial Expression Recognition in the Wild</a>
@@ -273,7 +278,7 @@
       </div>
     </div>
 
-    <div class="pub">
+    <div class="pub" data-type="conference">
       <div class="pub-thumb"><video src="thumbs/IEIE.mp4?v=3" poster="thumbs/IEIE.jpg?v=3" muted loop playsinline preload="metadata"></video></div>
       <div class="pub-body">
         <a class="pub-title" href="https://jungyu0413.github.io/Eye_Blink_Detection/" target="_blank" rel="noopener noreferrer">Study on Facial Composite Feature Analysis for Determining Subject Anxiety Levels on Low-Power Computing Modules</a>
@@ -351,6 +356,6 @@
 
 </main>
 
-<script src="script.js?v=5"></script>
+<script src="script.js?v=6"></script>
 </body>
 </html>

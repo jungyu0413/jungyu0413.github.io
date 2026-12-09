@@ -182,6 +182,41 @@ h2 {
   margin-bottom: 20px;
 }
 
+.pub-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.pub-filter {
+  padding: 4px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.pub-filter:hover,
+.pub-filter:focus-visible {
+  color: var(--heading);
+  border-color: var(--muted);
+}
+
+.pub-filter.is-active {
+  background: var(--heading);
+  border-color: var(--heading);
+  color: #fff;
+}
+
+.pub[hidden] {
+  display: none;
+}
+
 .pub {
   display: grid;
   grid-template-columns: 240px 1fr;

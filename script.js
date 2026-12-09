@@ -33,3 +33,18 @@ document.querySelectorAll('.dated-list[data-visible]').forEach(list => {
   button.addEventListener('click', () => { expanded = !expanded; render(); });
   render();
 });
+
+// Publication filters (All / Under Review / Conference)
+const filterButtons = document.querySelectorAll('.pub-filter');
+const pubs = document.querySelectorAll('.pub[data-type]');
+filterButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    const filter = button.dataset.filter;
+    filterButtons.forEach(b => {
+      const active = b === button;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', String(active));
+    });
+    pubs.forEach(pub => { pub.hidden = filter !== 'all' && pub.dataset.type !== filter; });
+  });
+});
