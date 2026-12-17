@@ -177,6 +177,12 @@ h2 {
   color: var(--muted);
 }
 
+.interests-note {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 /* ===== Research ===== */
 .section-lead {
   margin-bottom: 20px;
