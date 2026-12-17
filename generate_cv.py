@@ -245,12 +245,6 @@ def build_cv() -> CV:
         [("Project", "https://june65.github.io/Epsilon-Tilde/"), ("arXiv", "https://arxiv.org/abs/2611.33816"), ("Code", "https://github.com/june65/Epsilon-Tilde")],
     )
     pdf.publication(
-        "Revisiting Numerical Forecasting Models for Language-Based Trajectory Prediction",
-        "JunGyu Lee, Inhwan Bae, Hae-Gon Jeon",
-        "arXiv preprint, arXiv:2610.07954, 2026",
-        [("Project", "https://jungyu0413.github.io/MoRE/"), ("arXiv", "https://arxiv.org/abs/2610.07954"), ("Code", "https://github.com/jungyu0413/MoRE")],
-    )
-    pdf.publication(
         "IORA: Irregular Object Immobilization under Restricted Actuation",
         "Sang-Hun Han, Changyeon Won, JunGyu Lee, Min-Gyu Park, Hae-Gon Jeon",
         "arXiv preprint, arXiv:2610.30969, 2026",
@@ -258,6 +252,12 @@ def build_cv() -> CV:
     )
 
     pdf.year_heading("2027")
+    pdf.publication(
+        "Revisiting Numerical Forecasting Models for Language-Based Trajectory Prediction",
+        "JunGyu Lee, Inhwan Bae, Hae-Gon Jeon",
+        "International Conference on Learning Representations (ICLR), 2027",
+        [("Project", "https://jungyu0413.github.io/MoRE/"), ("arXiv", "https://arxiv.org/abs/2610.07954"), ("Code", "https://github.com/jungyu0413/MoRE")],
+    )
     pdf.publication(
         "Skeleton-Guided Progressive Test-Time Adaptation for Thin Curvilinear Structures",
         "Boa Jang*, JunGyu Lee*, Gwanho Lee, Jinwook Choi, Young-Gon Kim",
