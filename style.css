@@ -343,14 +343,12 @@ footer {
   }
 
   .interests {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px 14px;
+    grid-template-columns: 1fr;
+    gap: 22px;
   }
 
-  .interest {
-    flex: 0 0 calc((100% - 14px) / 2);
+  .interest h3 {
+    margin-top: 10px;
   }
 
   .two-col {
